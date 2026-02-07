@@ -1,0 +1,7 @@
+{
+  "name": "AI Image HD Enhancer",
+  "description": "Professional AI-powered image enhancer that restores detail, sharpens blurry photos, and improves clarity while preserving facial identity.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
